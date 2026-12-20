@@ -8,8 +8,8 @@
 # auto_updates: the app updates itself through Sparkle. `binary` links the `nacho` command.
 # Uninstalling doesn't touch Claude Code's settings: Disconnect in the app restores them first.
 cask "nacholimits" do
-  version "0.4.6"
-  sha256 "1315405f3bbe6ae15ba87308a18eb4bbcf305d5dd115f29eeeaade2f738bc895"
+  version "0.4.7"
+  sha256 "7cf6d339953bd871579ab8f02e9a2cabbf65627b60e5cbf7d6f4e25ba7459d1e"
 
   url "https://github.com/h3x4d3x4/NachoLimits-releases/releases/download/v#{version}/NachoLimits.dmg"
   name "Nacho Limits"
